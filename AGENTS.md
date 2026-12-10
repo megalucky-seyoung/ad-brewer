@@ -26,4 +26,4 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 # 스택 문서
 
-- AI SDK(`ai`, 공식 출처 https://ai-sdk.dev/llms.txt): AI 기능 작업을 시작할 때 `ai-sdk` 스킬을 따르고, 설치된 버전의 `node_modules/ai/docs/`를 기준으로 맞춘다. Claude는 `@ai-sdk/anthropic` 공급자로 직접 부르고(AI Gateway는 쓰지 않음), 모델 ID는 기억으로 쓰지 않고 Anthropic 모델 목록에서 확인한다.
+- AI SDK(`ai`, 공식 출처 https://ai-sdk.dev/llms.txt): AI 기능 작업을 시작할 때 `ai-sdk` 스킬을 따르고, 설치된 버전의 `node_modules/ai/docs/`를 기준으로 맞춘다. AI는 `@ai-sdk/google` 공급자로 Gemini API 무료 등급만 부르고(유료 API와 AI Gateway는 쓰지 않음), 모델 ID는 기억으로 쓰지 않고 구현 시점의 무료 등급 모델 목록에서 확인한다.
